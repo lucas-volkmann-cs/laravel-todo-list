@@ -1,60 +1,47 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Todo-list
+## Sobre o Projeto
+Aplicação Todo-list básica para reforçar o desenvolvimento web com Laravel.
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+## Contexto:
+A faculdade oferece uma abordagem teórica nas disciplinas, com pouca exigência de projetos práticos. 
+Por isso, este repositório faz parte de uma iniciativa pessoal para complementar minha formação, 
+colocando em prática os conteúdos estudados e desenvolvendo habilidades essenciais para o mercado de trabalho.
+<br>
+Passei pela disciplina inteira com facilidade pois ja trabalho com desenvolvimento web e ja estudei esse tema em outros cursos. 
+Porém nunca havia estudado Php. Portanto achei o momento oportuno para entender como o Php e mais especificamente o 
+Laravel funcionam e quais são as suas diferenças para as outras linguagens e frameworks de desenvolvimento web.
 
-## About Laravel
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## Informações Acadêmicas:
+| Curso |                       Ciência da Computação |
+|:-----------|--------------------------------------------:|
+| Semestre |                                     segundo |
+| Disciplina | Desenv. Web em Html5, Css, Javascript e Php |
+| Faculdade |                                     Estácio |
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Seções do README
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+- **Descrição** <br>
+  Breve resumo sobre o que o projeto faz, seu propósito e funcionalidades principais.
 
-## Learning Laravel
+- **Tecnologias Utilizadas** <br>
+    - Php
+    - HTML, css, JS
+    - Laravel
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+<hr>(A partir daqui o README não está finalizado)<hr>
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+- **Como Executar** <br>
+  Passos para rodar o projeto localmente:
+    1. Clone este repositório
+    2. Instale as dependências necessárias (se houver)
+    3. Execute o projeto conforme instruções específicas
 
-## Laravel Sponsors
+- **Funcionalidades** <br>
+  Liste as principais funcionalidades implementadas no projeto.
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+- **Aprendizados** <br>
+  Descreva os principais conceitos e habilidades que você praticou ou aprendeu com este projeto.
 
-### Premium Partners
-
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
-
-## Contributing
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-# laravel-todo-list
+- **Licença** <br>
+  Este projeto está sob a licença [escolha uma licença, ex: MIT].
